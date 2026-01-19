@@ -1,0 +1,52 @@
+# 👋 Hi, I'm Samin Safwan
+
+🚀 Aspiring Cybersecurity Specialist | Passionate about Ethical Hacking & Network Security | Open to Remote Opportunities
+
+---
+
+## 🛡️ Cybersecurity Skills
+
+- **Networking:** TCP/IP, DNS, DHCP, HTTP/HTTPS, Wireshark
+- **Operating Systems:** Linux (Kali, Ubuntu), Windows
+- **Tools:** Nmap, Burp Suite, Metasploit, Wireshark, Nessus
+- **Scripting & Programming:** Python, Bash
+- **Other:** Cybersecurity fundamentals, Vulnerability assessment, Penetration testing basics
+
+---
+
+## 🧪 Projects & Labs
+
+### 🔹 Network Scanning
+- Automated network scanner using Python & Nmap
+- Detects open ports and services
+- Repo: [network-scanner](https://github.com/yourusername/network-scanner)
+
+### 🔹 Web Vulnerability Testing
+- Explored OWASP Top 10 vulnerabilities
+- Used Burp Suite to test sample apps
+- Repo: [web-vuln-testing](https://github.com/yourusername/web-vuln-testing)
+
+### 🔹 Linux Scripting
+- Bash scripts for log monitoring and simple security checks
+- Repo: [linux-scripts](https://github.com/yourusername/linux-scripts)
+
+### 🔹 CTF / Lab Write-ups
+- Documented TryHackMe & HackTheBox challenges
+- Repo: [ctf-writeups](https://github.com/yourusername/ctf-writeups)
+
+---
+
+## 📜 Certifications & Learning
+- [TryHackMe: Complete Beginner Path](https://tryhackme.com/p/yourprofile)
+- [Other Certifications you get later]
+
+---
+
+## 🌐 Connect with Me
+- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+- Email: your.email@example.com
+- Twitter (optional): [@yourhandle](https://twitter.com/yourhandle)
+
+---
+
+⭐️ **Fun fact:** I love exploring network vulnerabilities and writing small automation scripts for practice!
